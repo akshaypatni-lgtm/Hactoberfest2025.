@@ -1,0 +1,13 @@
+    # Reverse a string
+    my_string = "Python"
+    reversed_string = my_string[::-1]
+    print(f"Reversed string: {reversed_string}")
+
+    # Count vowels in a string
+    text = "hello world"
+    vowels = "aeiou"
+    count = 0
+    for char in text:
+        if char in vowels:
+            count += 1
+    print(f"Number of vowels: {count}")
